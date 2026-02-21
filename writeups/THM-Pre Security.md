@@ -49,5 +49,5 @@ Revisiting them with structure and intention makes everything that comes next sh
 ---
 
 ## Certificate
+<img width="594" height="400" alt="Screen Shot 2026-02-21 at 12 10 59" src="https://github.com/user-attachments/assets/129c0114-d042-4d8f-835c-a06b7d5c9e5b" />
 
-![Pre Security Certificate](certificate.png)
