@@ -1,0 +1,38 @@
+PortSwigger Web Security Academy - Server-Side Vulnerabilities
+Platform: PortSwigger Web Security Academy
+Path: Server-Side Vulnerabilities
+Completed: February 25, 2026
+Labs Completed: 15 hands-on labs
+Tool Used: Burp Suite Community Edition
+
+Why I Did This
+To build a solid foundation in server-side web vulnerabilities before moving into more advanced penetration testing. 
+Understanding how these vulnerabilities work from an attacker's perspective is essential for real-world PT engagements.
+
+What I Covered
+1. Path Traversal
+Directory traversal vulnerabilities that allow an attacker to read arbitrary files on the server, including sensitive data outside the web root.
+2. Access Control
+Broken access control vulnerabilities that allow users to interact with data or functionality beyond their permissions. This was my favourite topic in the path - the logic behind these vulnerabilities and how subtle misconfigurations can lead to critical bugs was very interesting.
+3. Authentication
+Flawed authentication mechanisms that allow attackers to bypass login, brute-force credentials, or hijack sessions. Practiced using Burp Intruder to automate login attempts.
+4. Server-Side Request Forgery (SSRF)
+Vulnerabilities that allow attackers to trigger malicious server-to-server requests to unintended internal systems, abusing the server's trust relationships within the network.
+5. File Upload Vulnerabilities
+Insecure file upload functionality that can allow an attacker to upload and execute malicious files on the server. This section was the most challenging - required independent research to understand bypass techniques. Successfully uploaded a PHP web shell and used it to execute commands and exfiltrate data from the server.
+6. OS Command Injection
+Vulnerabilities that allow an attacker to execute arbitrary OS commands on the server, giving full control over the underlying system.
+7. SQL Injection
+Classic vulnerability that allows an attacker to interfere with database queries, potentially extracting sensitive data from arbitrary tables. This was the most technically demanding topic - requires deeper understanding that develops with more practice.
+
+Key Takeaways
+
+Access control flaws are often subtle and logic-based - easy to miss in code review but critical in impact
+File upload restrictions can almost always be bypassed with the right technique - never trust client-side validation alone
+SQL Injection remains one of the most impactful vulnerabilities despite being well-known
+Independent research and experimentation are essential when labs don't have a clear path forward
+
+
+Tools Used
+
+Burp Suite Community Edition - Intercepting requests, modifying parameters, running Intruder attacks
