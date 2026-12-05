@@ -4,7 +4,7 @@
 **Platform:** TryHackMe  
 **Path:** [Pre Security (New)](https://tryhackme.com/path/outline/presecurity)  
 **Completed:** February 2026  
-Duration: ~5 hours active learning (Platform recorded: 19 hours 10 minutes)
+**Duration:** ~5 hours active learning (Platform recorded: 19 hours 10 minutes)  
 **Labs:** 31 hands-on labs across 7 modules  
 
 ---
