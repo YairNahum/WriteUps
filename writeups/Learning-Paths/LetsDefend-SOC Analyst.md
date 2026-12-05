@@ -44,3 +44,4 @@ Correlating evidence across SIEM, EDR, network logs, and threat intelligence tur
 ---
 
 ## Certificate
+<img width="2000" height="1414" alt="Let&#39;s Defend SOC Analyst Certificate" src="https://github.com/user-attachments/assets/b7aced83-f231-4b7b-ac7c-a259e480d4ca" />
